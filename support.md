@@ -111,7 +111,7 @@ Contact : [banyaplace@gmail.com](mailto:banyaplace@gmail.com)
 
 **Zoomen:** Doppeltippen zum Vergrößern oder Zurücksetzen, mit zwei Fingern bis 16× zoomen. Ziehen, um dich umzusehen.
 
-**Sprache, 12/24-Stunden-Uhr und Ton:** in den **Einstellungen**.
+**Sprache, 12/24-Stunden-Uhr und Ton:** unter **Optionen**.
 
 **Das Wetter:** Sonne und Mond stehen an ihrer echten Position; Regen und Schnee folgen den Jahreszeiten der Stadt, sind aber kein Live-Wetter (die App geht nie online).
 
